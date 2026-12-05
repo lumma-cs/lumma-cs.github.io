@@ -46,6 +46,34 @@
 
 /* Mobile-first rendering safeguards */
 :root{color-scheme:light!important}html,body{width:100%;max-width:100%;min-width:0;overflow-x:hidden;background:#fbf9f4!important;color:#20352e!important}body{font-size:16px!important}.navbar{width:100%;background:#fbf9f4!important}.nav-container{width:min(1320px,calc(100% - 48px))!important}.brand{display:block;flex:0 0 auto}.brand img{display:block;width:138px!important;height:54px!important;max-width:138px!important;object-fit:contain!important}.hero{width:100%;background:#087b59!important}.hero-inner{width:100%;min-width:0}.hero-copy,.hero-visual{min-width:0}.visual{width:100%}a{overflow-wrap:anywhere}@media(max-width:760px){.nav-container{width:calc(100% - 36px)!important}.brand img{width:118px!important;height:48px!important;max-width:118px!important}.hero{padding-top:112px!important}.hero-inner{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important;gap:28px!important}.hero h1{font-size:clamp(2.8rem,12vw,4.4rem)!important}.container{width:calc(100% - 36px)!important}.intro-grid,.feature-grid,.sourdough-grid,.language-grid,.aya-grid,.contact-grid{grid-template-columns:minmax(0,1fr)!important}.programme-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.sustain-grid,.partner-grid{grid-template-columns:minmax(0,1fr)!important}.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.nav-links{width:100%;max-width:100%}}
+
+/* Programme detail panels */
+.fermentation-event{margin-top:30px;padding:clamp(24px,4vw,48px);border-radius:12px;background:#153d32;color:#fff}
+.fermentation-event-heading{max-width:760px}
+.fermentation-event-heading h3{font:600 clamp(2rem,4vw,3.2rem)/1.1 var(--serif);margin:4px 0 10px}
+.fermentation-subtitle{color:#f5a0ae;font-size:1.1rem;font-weight:700;margin-bottom:14px}
+.fermentation-event-heading>p:last-child{color:#ffffffd4;max-width:700px}
+.fermentation-details{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0}
+.fermentation-details>div{padding:17px;background:#ffffff12;border:1px solid #ffffff25;border-radius:7px}
+.fermentation-details span{display:block;color:#f6b96e;font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700;margin-bottom:6px}
+.fermentation-details strong{font-size:.88rem;line-height:1.5}
+.fermentation-agenda{border-top:1px solid #ffffff30;padding-top:24px}
+.fermentation-agenda h4{font:600 1.45rem var(--serif);margin-bottom:15px}
+.fermentation-agenda ol{list-style:none;counter-reset:agenda;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 22px}
+.fermentation-agenda li{counter-increment:agenda;position:relative;padding:0 0 0 38px;min-height:42px}
+.fermentation-agenda li:before{content:counter(agenda);position:absolute;left:0;top:1px;width:25px;height:25px;display:grid;place-items:center;border-radius:50%;background:#8a9950;color:#fff;font-weight:700;font-size:.75rem}
+.fermentation-agenda li strong,.fermentation-agenda li span{display:block}
+.fermentation-agenda li strong{font-size:.9rem}
+.fermentation-agenda li span{font-size:.8rem;color:#ffffffbd;line-height:1.5}
+.fermentation-credit{margin-top:25px;padding-top:17px;border-top:1px solid #ffffff30;text-align:center;color:#ffffffb8;font:italic 1rem var(--serif)}
+.arabic-curriculum{display:grid;gap:10px;margin:26px 0}
+.arabic-curriculum article{display:grid;grid-template-columns:34px 1fr;gap:13px;padding:14px 16px;background:#f4efe5;border-radius:7px}
+.arabic-curriculum article>span{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:#087b59;color:#fff;font-weight:700}
+.arabic-curriculum h3{font-size:.96rem;line-height:1.35;color:#153d32;margin-bottom:4px}
+.arabic-curriculum p{font-size:.82rem;line-height:1.5;color:#66736c;margin:0}
+@media(max-width:760px){.fermentation-details{grid-template-columns:repeat(2,minmax(0,1fr))}.fermentation-agenda ol{grid-template-columns:1fr}.fermentation-event{padding:24px 20px}.arabic-curriculum article{padding:13px}}
+@media(max-width:420px){.fermentation-details{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -216,22 +244,56 @@
             <div><span>02</span><h3 data-i18n="enzyme_title">Eco enzyme</h3><p data-i18n="enzyme_text">Explore a hands-on process for making use of fruit and vegetable scraps.</p></div>
           </article>
           <article class="sustain-card">
-            <div class="visual visual-food-fermentation" role="img" aria-label="Food fermentation in a glass jar"></div>
-            <div><span>03</span><h3 data-i18n="fermentation_title">Food fermentation</h3><p data-i18n="fermentation_text">Discover the basics of fermentation through practical food projects.</p></div>
+            <div class="visual visual-food-fermentation" role="img" aria-label="Fruit vinegar and ginger bug fermentation in glass jars"></div>
+            <div><span>03 / FERMENTATION</span><h3>Fruit Vinegar &amp; Ginger Bug</h3><p>Explore fruit fermentation to make vinegar, and learn how a ginger bug culture can be used to prepare naturally carbonated drinks.</p></div>
           </article>
         </div>
+        <section class="fermentation-event" aria-labelledby="fermentation-event-title">
+          <div class="fermentation-event-heading">
+            <span class="eyebrow light">Featured collaborative workshop</span>
+            <h3 id="fermentation-event-title">Dari Threads Jadi Teman Seperaman</h3>
+            <p class="fermentation-subtitle">“Peram Jadi Soda &amp; Cuka”</p>
+            <p>A practical introduction to fermentation through fruit vinegar and ginger bug. Participants explore the process, prepare fermentation ingredients and vessels, make fruit vinegar, and prepare a naturally carbonated drink using ginger bug.</p>
+          </div>
+          <div class="fermentation-details">
+            <div><span>Date</span><strong>Saturday, 5 December 2026</strong></div>
+            <div><span>Time</span><strong>09:00–11:20 WIB</strong></div>
+            <div><span>Venue</span><strong>Oemah Tawa<br>Jl. Patriot, Sudimara Pinang</strong></div>
+            <div><span>Dress code</span><strong>Earth tones</strong></div>
+          </div>
+          <div class="fermentation-agenda">
+            <h4>Workshop flow</h4>
+            <ol>
+              <li><strong>Opening</strong><span>Introduction to the raw ingredients</span></li>
+              <li><strong>Morning dhikr</strong><span>Preparing and washing the ingredients</span></li>
+              <li><strong>Sharing session</strong><span>Understanding fermentation: what creates sourness, sweetness and carbonation</span></li>
+              <li><strong>Preparation</strong><span>Preparing ingredients and fermentation vessels</span></li>
+              <li><strong>Hands-on workshop</strong><span>Making fruit vinegar and ginger bug</span></li>
+              <li><strong>Natural soda practice</strong><span>Preparing a naturally carbonated drink with ginger bug</span></li>
+              <li><strong>Closing</strong><span>Prayer and taking home the fermentation project</span></li>
+            </ol>
+          </div>
+          <p class="fermentation-credit">A collaboration between Oemah Tawa and LUMMA Creative Studio</p>
+        </section>
       </div>
     </section>
 
     <section class="language-section section-pad" id="language">
       <div class="container language-grid">
-        <div class="language-photo"><div class="visual visual-language-class" role="img" aria-label="Participants taking part in a language learning session"></div></div>
+        <div class="language-photo"><div class="visual visual-language-class" role="img" aria-label="Arabic language learning materials and classroom practice"></div></div>
         <div class="language-copy">
-          <span class="eyebrow" data-i18n="language_eyebrow">04 / Language Classes</span>
-          <h2 data-i18n="language_feature_title">Language grows<br><em>in conversation.</em></h2>
-          <p data-i18n="language_feature_text">LUMMA’s English and Arabic classes make language active, social and useful. Programmes support learners through guided conversation, practical activities and a welcoming environment where participation builds confidence.</p>
+          <span class="eyebrow">04 / Language Classes</span>
+          <h2>Arabic Grammar<br><em>Course Curriculum.</em></h2>
+          <p>A structured introduction to Arabic language learning, combining foundational grammar, Qur’anic vocabulary, understanding selected short surahs, reading comprehension, translation and guided speaking practice.</p>
           <div class="language-pills"><span>English</span><span>العربية</span></div>
-          <a href="#contact" class="text-link" data-i18n="language_cta">Discuss a language programme <span aria-hidden="true">↗</span></a>
+          <div class="arabic-curriculum">
+            <article><span>01</span><div><h3>Basic Concepts of Arabic Grammar</h3><p>Learn the fundamental concepts of Arabic grammar, including word types, their usage and examples.</p></div></article>
+            <article><span>02</span><div><h3>Vocabulary</h3><p>Learn key vocabulary from the Qur’an.</p></div></article>
+            <article><span>03</span><div><h3>Surah Al-Fatihah &amp; Some Small Surahs</h3><p>Understand the meanings and translations of Surah Al-Fatihah and selected short surahs from the end of the Qur’an.</p></div></article>
+            <article><span>04</span><div><h3>Reading Comprehension and Translation Practice</h3><p>Practise understanding short Arabic paragraphs and translating them into English and Indonesian.</p></div></article>
+            <article><span>05</span><div><h3>Speaking Practice</h3><p>Build confidence in using Arabic through guided speaking practice.</p></div></article>
+          </div>
+          <a href="#contact" class="text-link">Enquire about the Arabic course <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
