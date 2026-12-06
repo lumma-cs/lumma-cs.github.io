@@ -74,6 +74,38 @@
 @media(max-width:760px){.fermentation-details{grid-template-columns:repeat(2,minmax(0,1fr))}.fermentation-agenda ol{grid-template-columns:1fr}.fermentation-event{padding:24px 20px}.arabic-curriculum article{padding:13px}}
 @media(max-width:420px){.fermentation-details{grid-template-columns:1fr}}
 
+
+/* Expanded programme portfolio */
+.programme-detail-section{background:var(--paper)}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(35px,7vw,90px);align-items:center}
+.detail-copy h2{font:600 clamp(2.4rem,4vw,4rem)/1.12 var(--serif);letter-spacing:-.035em;color:var(--gd);margin-bottom:20px}
+.detail-copy>p{color:var(--muted);margin-bottom:20px}
+.detail-note{font-size:.82rem;color:var(--muted)}
+.detail-panel{padding:clamp(26px,4vw,44px);border-radius:10px;color:white;background:var(--g)}
+.detail-panel h3{font:600 clamp(1.8rem,3vw,2.5rem)/1.15 var(--serif);margin:12px 0}
+.detail-panel p{color:#ffffffd6}
+.detail-panel-kicker{font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:#ffd092;font-weight:700}
+.detail-meta{display:flex;justify-content:space-between;gap:15px;padding-top:15px;margin-top:17px;border-top:1px solid #ffffff35;font-size:.85rem}
+.detail-meta strong{text-align:right}
+.holiday-panel{background:#153d32}
+.muaythai-section{background:var(--cream)}
+.muaythai-panel{background:#a95f34}
+.class-level{padding:18px 20px;margin-top:14px;border-left:4px solid var(--orange);background:#fff;border-radius:0 7px 7px 0}
+.class-level h3{font:600 1.35rem var(--serif);color:var(--gd);margin-bottom:5px}
+.class-level p{color:#52645b;font-size:.9rem}
+.class-level span{display:block;margin-top:8px;color:#9a5a25;font-size:.78rem;font-weight:700}
+.journey-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.journey-grid article{padding:25px 22px;background:white;border-radius:8px;border-top:4px solid var(--g)}
+.journey-grid article>span{color:var(--orange);font-size:.7rem;font-weight:700;letter-spacing:.1em}
+.journey-grid h3{font:600 1.35rem/1.2 var(--serif);color:var(--gd);margin:15px 0 10px}
+.journey-grid p{font-size:.86rem;color:var(--muted)}
+.outcomes-strip{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:22px;padding:18px 20px;background:var(--cream);border-radius:8px}
+.outcomes-strip strong{color:var(--gd);margin-right:8px}
+.outcomes-strip span{padding:6px 10px;background:white;border-radius:4px;color:#52645b;font-size:.75rem}
+.language-collab{margin:22px 0}
+@media(max-width:980px){.journey-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.detail-grid{grid-template-columns:1fr}.journey-grid{grid-template-columns:1fr}.outcomes-strip{align-items:flex-start;flex-direction:column}.detail-meta{flex-direction:column}.detail-meta strong{text-align:left}}
+
 </style>
 </head>
 <body>
@@ -152,7 +184,7 @@
       <div class="container">
         <div class="section-heading">
           <span class="eyebrow" data-i18n="programmes_eyebrow">What we bring to the table</span>
-          <h2 data-i18n="programmes_title">Four ways to learn together.</h2>
+          <h2 data-i18n="programmes_title">A growing portfolio of ways to learn together.</h2>
           <p data-i18n="programmes_intro">Different disciplines, one shared approach: practical learning with room to explore.</p>
         </div>
         <div class="programme-grid">
@@ -183,6 +215,22 @@
             <h3 data-i18n="language_title">Language Classes</h3>
             <p data-i18n="language_short">Build confidence in English and Arabic through participation.</p>
             <span class="card-arrow">↗</span>
+          </a>
+          <a href="#creative-holiday" class="programme-card programme-arts">
+            <span class="programme-number">05</span><span class="programme-icon">✦</span>
+            <h3>Creative Holiday</h3><p>Project-based creative activities for learners aged 7 and above.</p><span class="card-arrow">↗</span>
+          </a>
+          <a href="#muaythai" class="programme-card programme-bread">
+            <span class="programme-number">06</span><span class="programme-icon">◉</span>
+            <h3>Muaythai Classes</h3><p>Small-group basic and advanced training with Coach Bryan.</p><span class="card-arrow">↗</span>
+          </a>
+          <a href="#speaking-club" class="programme-card programme-language">
+            <span class="programme-number">07</span><span class="programme-icon">Aa</span>
+            <h3>Speaking English Club</h3><p>Project-based English practice that builds confidence and presentation skills.</p><span class="card-arrow">↗</span>
+          </a>
+          <a href="#quranic-arabic" class="programme-card programme-earth">
+            <span class="programme-number">08</span><span class="programme-icon">العربية</span>
+            <h3>Qur’anic Arabic</h3><p>A collaborative learning class with Recht Koffie.</p><span class="card-arrow">↗</span>
           </a>
         </div>
       </div>
@@ -253,24 +301,24 @@
             <span class="eyebrow light">Featured collaborative workshop</span>
             <h3 id="fermentation-event-title">Dari Threads Jadi Teman Seperaman</h3>
             <p class="fermentation-subtitle">“Peram Jadi Soda &amp; Cuka”</p>
-            <p>A practical introduction to fermentation through fruit vinegar and ginger bug. Participants explore the process, prepare fermentation ingredients and vessels, make fruit vinegar, and prepare a naturally carbonated drink using ginger bug.</p>
+            <p>A collaborative, hands-on introduction to fermentation. Participants learn what creates sourness, sweetness and carbonation; prepare ingredients and fermentation vessels; make fruit vinegar and ginger bug; and practise preparing a naturally carbonated drink.</p>
           </div>
           <div class="fermentation-details">
-            <div><span>Date</span><strong>Saturday, 5 December 2026</strong></div>
-            <div><span>Time</span><strong>09:00–11:20 WIB</strong></div>
-            <div><span>Venue</span><strong>Oemah Tawa<br>Jl. Patriot, Sudimara Pinang</strong></div>
-            <div><span>Dress code</span><strong>Earth tones</strong></div>
+            <div><span>Format</span><strong>Hands-on fermentation workshop</strong></div>
+            <div><span>Topics</span><strong>Fruit vinegar and ginger bug</strong></div>
+            <div><span>Practice</span><strong>Preparation, fermentation and natural carbonation</strong></div>
+            <div><span>Collaboration</span><strong>Oemah Tawa × LUMMA</strong></div>
           </div>
           <div class="fermentation-agenda">
             <h4>Workshop flow</h4>
             <ol>
               <li><strong>Opening</strong><span>Introduction to the raw ingredients</span></li>
-              <li><strong>Morning dhikr</strong><span>Preparing and washing the ingredients</span></li>
+              <li><strong>Morning remembrance</strong><span>Preparing and washing the ingredients</span></li>
               <li><strong>Sharing session</strong><span>Understanding fermentation: what creates sourness, sweetness and carbonation</span></li>
               <li><strong>Preparation</strong><span>Preparing ingredients and fermentation vessels</span></li>
               <li><strong>Hands-on workshop</strong><span>Making fruit vinegar and ginger bug</span></li>
               <li><strong>Natural soda practice</strong><span>Preparing a naturally carbonated drink with ginger bug</span></li>
-              <li><strong>Closing</strong><span>Prayer and taking home the fermentation project</span></li>
+              <li><strong>Closing</strong><span>Closing prayer and sharing the fermentation projects</span></li>
             </ol>
           </div>
           <p class="fermentation-credit">A collaboration between Oemah Tawa and LUMMA Creative Studio</p>
@@ -282,9 +330,10 @@
       <div class="container language-grid">
         <div class="language-photo"><div class="visual visual-language-class" role="img" aria-label="Arabic language learning materials and classroom practice"></div></div>
         <div class="language-copy">
-          <span class="eyebrow">04 / Language Classes</span>
-          <h2>Arabic Grammar<br><em>Course Curriculum.</em></h2>
-          <p>A structured introduction to Arabic language learning, combining foundational grammar, Qur’anic vocabulary, understanding selected short surahs, reading comprehension, translation and guided speaking practice.</p>
+          <span class="eyebrow">04 / English &amp; Arabic Learning</span>
+          <h2 id="quranic-arabic">Qur’anic Arabic<br><em>Learning Class.</em></h2>
+          <p>A collaborative Sunday learning class by LUMMA Creative Studio and Recht Koffie, designed to help learners understand Qur’anic Arabic in a warm, focused and inspiring atmosphere. The curriculum combines foundational Arabic grammar, Qur’anic vocabulary, selected short surahs, reading comprehension, translation and guided speaking practice.</p>
+          <div class="studio-note language-collab"><strong>In collaboration with Recht Koffie</strong><span>Qur’anic Arabic learning through a structured, beginner-friendly course.</span></div>
           <div class="language-pills"><span>English</span><span>العربية</span></div>
           <div class="arabic-curriculum">
             <article><span>01</span><div><h3>Basic Concepts of Arabic Grammar</h3><p>Learn the fundamental concepts of Arabic grammar, including word types, their usage and examples.</p></div></article>
@@ -295,6 +344,65 @@
           </div>
           <a href="#contact" class="text-link">Enquire about the Arabic course <span aria-hidden="true">↗</span></a>
         </div>
+      </div>
+    </section>
+
+    <section class="programme-detail-section section-pad" id="creative-holiday">
+      <div class="container detail-grid">
+        <div class="detail-copy">
+          <span class="eyebrow">05 / Creative Holiday with LUMMA</span>
+          <h2>Make the holidays<br><em>an opportunity to create.</em></h2>
+          <p>A hands-on holiday programme for creative learners aged 7 and above. Each session centres on a practical project that combines making, experimenting and learning new skills.</p>
+          <div class="tag-list"><span>Sourdough sandwich</span><span>Macramé clay-bead keychain</span><span>Rope wall art</span><span>Sourdough cookies</span><span>Mirror clay</span></div>
+          <p class="detail-note">The programme is organised in batches. Activities and session arrangements may be adjusted to programme needs.</p>
+        </div>
+        <div class="detail-panel holiday-panel">
+          <span class="detail-panel-kicker">Creative project series</span>
+          <h3>From idea to finished creation</h3>
+          <p>Explore food-making and craft projects, from preparing a high-protein sourdough sandwich and baking sourdough cookies to creating macramé accessories, rope wall art and a decorative clay mirror.</p>
+          <div class="detail-meta"><span>For creative learners</span><strong>Ages 7+</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="programme-detail-section muaythai-section section-pad" id="muaythai">
+      <div class="container detail-grid">
+        <div class="detail-panel muaythai-panel">
+          <span class="detail-panel-kicker">Small-group training</span>
+          <h3>Train with purpose.</h3>
+          <p>Muaythai classes led by Coach Bryan, with a maximum of four participants per session to support focused coaching and individual progress.</p>
+          <div class="detail-meta"><span>Coach</span><strong>Coach Bryan</strong></div>
+          <div class="detail-meta"><span>Group size</span><strong>Maximum 4 participants</strong></div>
+        </div>
+        <div class="detail-copy">
+          <span class="eyebrow">06 / Muaythai Class</span>
+          <h2>Build technique,<br><em>fitness and discipline.</em></h2>
+          <div class="class-level">
+            <h3>Basic Class</h3><p>Basic striking, padwork, cardio and strength training.</p>
+            <span>60 minutes · IDR 440,000 per session</span>
+          </div>
+          <div class="class-level">
+            <h3>Advanced Class</h3><p>Technical training, drill training, light sparring and training tailored to athlete goals.</p>
+            <span>90 minutes · IDR 1,000,000 per session</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="programme-detail-section section-pad" id="speaking-club">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">07 / Speaking English Club</span>
+          <h2>Speak. Plan. Create. Present.</h2>
+          <p>A fun, project-based English club where learners develop a topic of their choice and turn it into a presentation for an international online guest.</p>
+        </div>
+        <div class="journey-grid">
+          <article><span>01 / DREAM IT</span><h3>Choose a topic</h3><p>Explore interests, brainstorm ideas, build useful vocabulary and make a simple presentation plan.</p></article>
+          <article><span>02 / MAKE IT</span><h3>Create presentation materials</h3><p>Prepare slides, a short video, crafts, a model or other materials that communicate the chosen topic.</p></article>
+          <article><span>03 / OWN THE STAGE</span><h3>Practise and prepare</h3><p>Improve speaking, pronunciation and presentation skills, and practise answering questions.</p></article>
+          <article><span>04 / SHOWTIME</span><h3>Present to an international guest</h3><p>Deliver a structured 15-minute presentation in English, followed by a friendly question-and-answer session with an international guest online.</p></article>
+        </div>
+        <div class="outcomes-strip"><strong>Learning outcomes</strong><span>Express ideas in English</span><span>Organise a presentation</span><span>Use descriptive vocabulary</span><span>Speak with confidence</span><span>Interact through Q&amp;A</span></div>
       </div>
     </section>
 
